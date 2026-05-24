@@ -1,0 +1,293 @@
+@import url("normalize.css");
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    display: block;
+    margin: 0;
+    padding: 0;
+    font-weight: normal;
+    font-family: Roboto, sans-serif;
+}
+
+body {
+    display: block;
+}
+
+h1, h2, h3, h4, h5, h6, p, ol, ul {
+    margin: 0;
+    padding: 0;
+    font-weight: normal;
+    font-family: Roboto, sans-serif;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+/* header section start */
+.header {
+    width: 100%;
+    background-color: #007765;
+    height: 84px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 21;
+}
+
+.header_content {
+    width: 100%;
+    max-width: 1219px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 55px;
+    padding-right: 55px;
+}
+
+.header_logo {
+    display: inline-block;
+    max-width: 184px;
+    height: 45px;
+    margin-top: 5px;
+}
+
+.header_container {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header_link {
+    font-weight: 500;
+    margin-left: 8px;
+    font-size: 24px;
+    line-height: 28px;
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.header_link:hover {
+    color: #000000;
+}
+
+.header_list {
+    padding: 28px 0 0;
+    padding-top: 28px;
+    padding-bottom: 28px;
+    margin-left: 10px;
+}
+/* header section end */
+
+/* jumbotron section start */
+.jumbotron {
+    padding-top: 160px;
+    padding-bottom: 160px;
+    background: url(../images/PiperNet.png) center no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 403px;
+    background-position: 0 0;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 84px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.jumbotron_title {
+    font-weight: 500;
+    font-size: 72px;
+    line-height: 84px;
+    text-align: center;
+    color: #FFFFFF;
+}
+/* jumbotron section end */
+
+/* the problem section start */
+.problem {
+    background-color: #EEEEEE;
+    padding-top: 55px;
+    padding-bottom: 92px;
+}
+
+.problem_container {
+    max-width: 1219px;
+    margin: 0 auto;
+    padding-left: 55px;
+    padding-right: 55px;
+}
+
+.problem_title {
+    padding-bottom: 16px;
+    color: #007765;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 64px;
+    line-height: 75px;
+    text-align: center;
+}
+
+.problem_content {
+    font-style: normal;
+    font-weight: normal;
+    font-size: 32px;
+    line-height: 37px;
+}
+/* the problem section end */
+
+/* hero section start */
+.hero {
+    padding-top: 128px;
+    padding-bottom: 128px;
+    background-image: url(../images/hero.png);
+    background-size: cover;
+    background-position: 0 0;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero_container {
+    box-sizing: border-box;
+    max-width: 1219px;
+    margin: 0 auto;
+    padding: 0 55px 0;
+}
+
+.hero_content {
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 56px;
+    font-style: italic;
+    color: #FFFFFF;
+    text-align: center;
+    max-width: 893px;
+}
+/* hero section end */
+.ppc {
+    background-color: #FFFFFF;
+}
+
+.ppc_title_description {
+    color: #007765;
+    text-align: center;
+    font-size: 64px;
+    font-weight: 500;
+    line-height: 75px;
+    padding-top: 48px;
+}
+
+.introducing_logo {
+    float: left;
+    margin-right: 48px;
+    margin-left: 118px;
+    width: 115px;
+    height: 115px;
+    margin-top: 16px;
+}
+
+.ppc_content {
+    max-width: 1110px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 16px;
+    padding-bottom: 92px;
+    font-size: 32px;
+    line-height: 37,5px;
+    font-weight: 400;
+}
+
+.italic {
+    font-style: italic;
+}
+/* ppc section start */
+
+/* the team section start */
+.content_title {
+    text-align: center;
+    color: #007765;
+    font-size: 64px;
+    line-height: 75px;
+    font-weight: 500;
+    padding-top: 48px;
+}
+
+.the_team {
+    background-color: #EEEEEE;
+}
+
+.the_team_logo {
+    max-width: 1110px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 94px;
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    max-width: 365px;
+    height: 283px;
+    margin-top: 32px;
+}
+
+.card_img {
+    padding-left: 91px;
+    padding-right: 91px;
+    padding-bottom: 12px;
+    padding-top: 24px;
+}
+
+.card_title {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21px;
+    font-style: italic;
+    text-align: center;
+}
+
+.card_name {
+    font-size: 24px;
+    line-height: 28px;
+    color: #007765;
+    font-weight: 700;
+    text-align: center;
+}
+/* the team section end */
+
+/* rectangle section start */
+.footer {
+    background-color: #333333;
+}
+
+.footer_box {
+    max-width: 1219px;
+    height: 176px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer_description {
+    text-align: center;
+    color: white;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 21px;
+    margin-bottom: 64;
+    margin-left: 340px;
+    margin-right: 340px;
+    padding-top: 48px;
+}
+/* rectangle section end */
